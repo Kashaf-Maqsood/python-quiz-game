@@ -132,7 +132,7 @@ self._thread = threading.Thread(target=self._run, daemon=True)
 ## 👩‍💻 Author
 
 **Kashaf**
-Learning Python for Data Analytics 🚀
+Learning Python🚀
 
 ---
 
